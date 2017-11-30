@@ -7,7 +7,7 @@
 
 # Programming
 
-1. ACE in a nutshell
+1. [ACE in a nutshell](https://github.com/tehKaiN/ACE/wiki/ACE-in-a-nutshell)
 2. Hello World example
 3. Bobs
 4. Fonts
