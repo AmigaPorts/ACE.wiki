@@ -8,7 +8,11 @@
 # Programming
 
 1. [ACE in a nutshell](https://github.com/tehKaiN/ACE/wiki/ACE-in-a-nutshell)
-2. Hello World example
-3. Bobs
-4. Fonts
-5. View & viewports explained
+1. Hello World example
+1. Blitter
+1. Fonts
+1. View & viewports explained
+1. Copperlists
+1. Sprites
+1. Audio
+1. DMA Access
