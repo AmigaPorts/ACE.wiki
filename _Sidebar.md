@@ -7,7 +7,7 @@
 
 # Programming
 
-1. [ACE in a nutshell](https://github.com/tehKaiN/ACE/wiki/ACE-in-a-nutshell)
+1. [[ACE in a nutshell|ACE-in-a-nutshell]]
 1. Hello World example
 1. Blitter
 1. Fonts
@@ -20,5 +20,5 @@
 # Conversion tools
 
 1. Pallettes
-1. Bitmaps
+1. [[Bitmaps|Bitmap-conversion]]
 1. Fonts
